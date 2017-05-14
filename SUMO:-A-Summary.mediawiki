@@ -1,0 +1,18 @@
+== Overview ==
+SUMO Stands for '''S'''imulator of '''U'''rban '''MO'''bility. It is an [https://github.com/planetsumo/sumo open source] tool designed for the implementation of road/traffic networks, and the execution of vehicle behavior against such networks. SUMO uses XML files to describe networks, vehicles, and their routes.
+
+== What is SUMO? ==
+
+== What ''isn't'' SUMO? ==
+
+= Relevance To This Project =
+
+= Usage and Use-Cases =
+
+= Dependencies =
+
+= Applications =
+
+= Future =
+
+= Links =
