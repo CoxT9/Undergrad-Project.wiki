@@ -2,17 +2,30 @@
 SUMO Stands for '''S'''imulator of '''U'''rban '''MO'''bility. It is an [https://github.com/planetsumo/sumo open source] tool designed for the implementation of road/traffic networks, and the execution of vehicle behavior against such networks. SUMO uses XML files to describe networks, vehicles, and their routes.
 
 == What is SUMO? ==
+SUMO is a time-discrete, space-continuous traffic network simulator. Time in SUMO is identified by specific intervals, and space (ie: a given vehicle's position) is identified by floating-point coordinates. SUMO is used to examine the behavior of a road network and the vehicles which act upon it. This includes analysis of lane density, travel time, and fuel emission. SUMO is ultimately composed of networks and vehicles, though this relationship can have some nuances. 
 
-== What ''isn't'' SUMO? ==
+=== Networks ===
+Networks consists of vertices (junctions) and edges (roads), which can have multiple lanes. This allows SUMO networks to be examined as graphs in the traditional sense. To avoid busywork spent building sample networks, networks can be built with different tools.
 
-= Relevance To This Project =
+==== NETGENERATE (Standard/Random networks) ====
+NETGENERATE is a tool which ships natively with SUMO. NETGENERATE's use case is straightforward - generation of different types of SUMO-compatible networks. Options include spiral, grid and random networks of various sizes and complexity. For example, the following NETGENERATE unix command will generate a random network of 10 nodes:
+<pre>
+netgenerate --rand -o 10Nodes.net.xml --rand.iterations=10
+</pre>
+
+==== NETCONVERT (OpenStreetMap import) ====
+NETCONVERT is another native SUMO tool. The use case here is to convert networks from source such as [https://www.openstreetmap.org OpenStreetMap] into SUMO-compatible networks. NETCONVERT has a wide variety of options for specifying how an incoming network ought to be converted. Here is an example network conversion, a map of the University of Manitoba Fort Garry Campus converted into a SUMO Network:
+
+<screenshot>
+
+=== Vehicles ===
+
+=== Specifications ===
 
 = Usage and Use-Cases =
 
+= Relevance To This Project =
+
 = Dependencies =
-
-= Applications =
-
-= Future =
 
 = Links =
