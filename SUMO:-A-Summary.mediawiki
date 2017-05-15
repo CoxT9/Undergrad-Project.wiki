@@ -4,6 +4,10 @@ SUMO Stands for '''S'''imulator of '''U'''rban '''MO'''bility. It is an [https:/
 == What is SUMO? ==
 SUMO is a time-discrete, space-continuous traffic network simulator. Time in SUMO is identified by specific intervals, and space (ie: a given vehicle's position) is identified by floating-point coordinates. SUMO is used to examine the behavior of a road network and the vehicles which act upon it. This includes analysis of lane density, travel time, and fuel emission. SUMO is ultimately composed of networks and vehicles, though this relationship can have some nuances. 
 
+The following graph is useful for thinking about the relationships between entities in a SUMO simulation environment:
+
+<graph></graph>
+
 === Networks ===
 Networks consists of vertices (junctions) and edges (roads), which can have multiple lanes. This allows SUMO networks to be examined as graphs in the traditional sense. To avoid busywork spent building sample networks, networks can be built with different tools.
 
@@ -19,8 +23,6 @@ NETCONVERT is another native SUMO tool. The use case here is to convert networks
 <screenshot>
 
 === Vehicles ===
-
-== Specifications ==
 
 = Usage and Use-Cases =
 
