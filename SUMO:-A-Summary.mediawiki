@@ -18,7 +18,7 @@ The following graph is useful for thinking about the relationships between entit
    main -> printf;
    execute -> compare;
  }
-'/img>
+'></img>
 
 === Networks ===
 Networks consists of vertices (junctions) and edges (roads), which can have multiple lanes. This allows SUMO networks to be examined as graphs in the traditional sense. To avoid busywork spent building sample networks, networks can be built with different tools.
