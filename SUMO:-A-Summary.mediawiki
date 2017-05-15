@@ -7,6 +7,18 @@ SUMO is a time-discrete, space-continuous traffic network simulator. Time in SUM
 The following graph is useful for thinking about the relationships between entities in a SUMO simulation environment:
 
 <graph></graph>
+<img src='https://g.gravizo.com/svg?
+ digraph G {
+   main -> parse -> execute;
+   main -> init;
+   main -> cleanup;
+   execute -> make_string;
+   execute -> printf
+   init -> make_string;
+   main -> printf;
+   execute -> compare;
+ }
+'/>
 
 === Networks ===
 Networks consists of vertices (junctions) and edges (roads), which can have multiple lanes. This allows SUMO networks to be examined as graphs in the traditional sense. To avoid busywork spent building sample networks, networks can be built with different tools.
