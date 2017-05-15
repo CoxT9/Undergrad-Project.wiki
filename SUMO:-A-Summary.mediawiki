@@ -23,6 +23,11 @@ NETCONVERT is another native SUMO tool. The use case here is to convert networks
 <screenshot>
 
 === Vehicles ===
+Vehicles are the actors in a SUMO environment. Vehicles themselves have parameters such as emissions, size and speed. Vehicles may correspond to routes (A specific path from a source to destination) or trips (A source, destination pair with no path specified). Tools exist for the generation of both routes and trips.
+
+==== DUAROUTER ====
+
+==== RandomTrips ====
 
 = Usage and Use-Cases =
 
