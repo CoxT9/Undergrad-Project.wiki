@@ -57,11 +57,12 @@ In order to satisfy project needs, a mechanism for route choice & re-routing mus
 The relevance of SUMO to this project is route choice & re-routing. The goal of this project is to identify advantages of an Ant Colony Optimization system for use in traffic networks. This includes the analysis of average vehicle travel time and average fuel emissions/cost. Improvements upon existing ACO-traffic systems (such as pheromone-repellent ACO) will also be investigated. Powered by TraCI, SUMO will be an effective tool for this project's execution.
 
 = Links =
-* SUMO Wiki:
-* SUMO Source:
-* TraCI Homepage:
-* OpenStreetMap:
+* SUMO Wiki Homepage: http://sumo.dlr.de/wiki/Simulation_of_Urban_MObility_-_Wiki
+* SUMO Source: https://github.com/planetsumo/sumo
+* Original SUMO publication: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.452.3969&rep=rep1&type=pdf
+* TraCI Homepage: http://www.sumo.dlr.de/userdoc/TraCI.html
+* Original TraCI publication: http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.459.1926&rep=rep1&type=pdf
+* OpenStreetMap: https://www.OpenStreetMap.org
 * Relevant publications which use SUMO:
-**
-**
-**
+** https://www.researchgate.net/publication/281026832_MACO_Modified_ACO_for_reducing_travel_time_in_VANETs
+** https://www.researchgate.net/publication/264752116_An_Inverted_Ant_Colony_Optimization_approach_to_traffic
