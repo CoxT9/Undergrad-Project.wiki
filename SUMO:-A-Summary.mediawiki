@@ -2,7 +2,7 @@
 SUMO Stands for '''S'''imulator of '''U'''rban '''MO'''bility. It is an [https://github.com/planetsumo/sumo open source] tool designed for the implementation of road/traffic networks, and the execution of vehicle behavior against such networks. SUMO uses XML files to describe networks, vehicles, and their routes.
 
 = What is SUMO? =
-SUMO is a time-discrete, space-continuous traffic network simulator. Time in SUMO is identified by specific intervals, and space (ie: a given vehicle's position) is identified by floating-point coordinates. SUMO is used to examine the behavior of a road network and the vehicles which act upon it. This includes analysis of lane density, travel time, and fuel emission. SUMO is ultimately composed of networks and vehicles, though this relationship can have some nuances. 
+SUMO is a time-discrete, space-continuous traffic network simulator. The standard SUMO package comes with command-line and GUI versions, as well as an array of tools and scripts for general ease of use. Time in SUMO is identified by specific intervals, and space (ie: a given vehicle's position) is identified by floating-point coordinates. SUMO is used to examine the behavior of a road network and the vehicles which act upon it. This includes analysis of lane density, travel time, and fuel emission. SUMO is ultimately composed of networks and vehicles, though this relationship can have some nuances. 
 
 The following graph is useful for thinking about the relationships between entities in a SUMO simulation environment:
 
@@ -18,16 +18,26 @@ netgenerate --rand -o 10Nodes.net.xml --rand.iterations=10
 </pre>
 
 === NETCONVERT ===
-NETCONVERT is another native SUMO tool. The use case here is to convert networks from source such as [https://www.openstreetmap.org OpenStreetMap] into SUMO-compatible networks. NETCONVERT has a wide variety of options for specifying how an incoming network ought to be converted. Here is an example network conversion, a map of the University of Manitoba Fort Garry Campus converted into a SUMO Network:
+NETCONVERT is another native SUMO tool. The use case here is to convert networks from sources such as [https://www.openstreetmap.org OpenStreetMap] into SUMO-compatible networks. NETCONVERT has a wide variety of options for specifying how an incoming network ought to be converted. Here is an example network conversion, a map of the University of Manitoba Fort Garry Campus converted into a SUMO Network:
 
 <screenshot>
 
 == Vehicles ==
 Vehicles are the actors in a SUMO environment. Vehicles themselves have parameters such as emissions, size and speed. Vehicles may correspond to routes (A specific path from a source to destination) or trips (A source, destination pair with no path specified). Tools exist for the generation of both routes and trips.
 
-=== DUAROUTER ===
-
 === RandomTrips ===
+RandomTrips (randomTrips.py) is a Python script which ships natively with SUMO (For this project, I symlinked randomTrips.py to randomTrips and appended it to my $PATH). This tool accepts various specifications but is ultimately designed for the generation of (random) trips against a given network (.net.xml). Note that trips are '''not''' associated with any specific vehicle, they are simply source-destination pairs. The following command generates a trips file of 5 different trips from the network specified:
+
+<pre>
+randomTrips -n 10Nodes.net.xml -e 5
+</pre>
+
+=== DUAROUTER ===
+DUAROUTER is a SUMO-native tool used for defining the path from source to destination for given trips on a given network. Routing algorithms such as Dijkstra and A* can be specified to produce an offline (pre-simulation) SUMO route evaluation for vehicles. DUAROUTER produces a '''route file''', which can be used in a SUMO simulation to define the specific paths vehicles will take. =The following DUAROUTER command accepts a trips file and defines vehicles and routes for such trips on the network specified:
+
+<pre>
+duarouter --trip-files trips.trips.xml --net-file 10Nodes.net.xml  --output-file DemoRoutes.rou.xml
+</pre>
 
 = Usage and Use-Cases =
 
