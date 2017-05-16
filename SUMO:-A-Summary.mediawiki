@@ -24,7 +24,7 @@ The following command, using "campus.osm.xml" which was pulled from OpenStreetMa
 <pre>
 netconvert --geometry.remove --roundabouts.guess --ramps.guess --junctions.join --tls.discard-simple --tls.join --osm-files campus.osm.xml -o campus.net.xml
 </pre>
-...will produce the following network (the command parameters were pulled from wiki recommendations).
+...will produce the following network (the command parameters were pulled from wiki recommendations):
 
 <screenshot></screenshot>
 
@@ -46,12 +46,12 @@ duarouter --trip-files Demo.trips.xml --net-file 10Nodes.net.xml  --output-file 
 </pre>
 
 = Usage and Use-Cases =
-SUMO is used to define networks and the vehicles which traverse them. Routes may be computed by SUMO Offline (before simulation execution) by DUAROUTER or SUMO itself. SUMO is '''not''' a tool for in-simulation routing and rerouting or real-time traffic management. Dependencies must be introduced to SUMO to facilitate more than "static" traffic modelling and analysis.
+SUMO is used to define networks and the vehicles which traverse them. Routes may be computed by SUMO Offline (before simulation execution) by DUAROUTER or SUMO itself. SUMO is '''not''' natively a tool for in-simulation routing/rerouting or real-time traffic management.
 
 A clear use-case of SUMO is the evaluation of various routing mechanisms against input networks. Other use cases include traffic light optimization, route choice & re-routing, vehicular communication methods, and traffic forecasting. 
 
 = Dependencies =
-In order to satisfy project needs, a mechanism for route choice & re-routing must be established. SUMO does not natively support this re-routing - the basic SUMO tools only support simple (pre-simulation) route choice. A specific dependency is required for re-routing, or real-time traffic management in general. This tool is '''TraCI''' ('''Tra'''ffic '''C'''ontrol '''I'''nterface). TraCI is a set of Python APIs designed for the evaluation and manipulation of network and vehicular behavior '''during''' a SUMO simulation's run. 
+In order to satisfy project needs, a mechanism for route choice & re-routing must be established. SUMO does not natively support re-routing - the basic SUMO tools only support simple (pre-simulation) route choice. A specific dependency is required for re-routing or real-time traffic management in general. This dependency is '''TraCI''' ('''Tra'''ffic '''C'''ontrol '''I'''nterface). TraCI is a set of Python APIs designed for the evaluation and manipulation of network and vehicular behavior '''during''' a SUMO simulation's run. 
 
 = Relevance To This Project =
 The relevance of SUMO to this project is route choice & re-routing. The goal of this project is to identify advantages of an Ant Colony Optimization system for use in traffic networks. This includes the analysis of average vehicle travel time and average fuel emissions/cost. Improvements upon existing ACO-traffic systems (such as pheromone-repellent ACO) will also be investigated. Powered by TraCI, SUMO will be an effective tool for this project's execution.
