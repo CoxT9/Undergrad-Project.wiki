@@ -8,7 +8,7 @@ The following graph is useful for thinking about the relationships between entit
 
 [[images/sumo_diagram.PNG]]
 
-''lanesand junctions compose networks. Networks and vehicles compose routes. Routes and networks are the inputs of a simulation. Routes are implementations of trips, which can be passed to SUMO in places of routes.''
+''lanes and junctions compose networks. Networks and vehicles compose routes. Routes and networks are the inputs of a simulation. Routes are implementations of trips, which can be passed to SUMO in places of routes.''
 == Networks ==
 Networks consists of vertices (junctions) and edges (roads), which can have multiple lanes. This allows SUMO networks to be examined as graphs in the traditional sense. To avoid busywork spent building sample networks, networks can be built with different tools.
 
