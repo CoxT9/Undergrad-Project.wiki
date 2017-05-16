@@ -29,14 +29,14 @@ Vehicles are the actors in a SUMO environment. Vehicles themselves have paramete
 RandomTrips (randomTrips.py) is a Python script which ships natively with SUMO (For this project, I symlinked randomTrips.py to randomTrips and appended it to my $PATH). This tool accepts various specifications but is ultimately designed for the generation of (random) trips against a given network (.net.xml). Note that trips are '''not''' associated with any specific vehicle, they are simply source-destination pairs. The following command generates a trips file of 5 different trips from the network specified:
 
 <pre>
-randomTrips -n 10Nodes.net.xml -e 5
+randomTrips -n 10Nodes.net.xml -e 5 -o Demo.trips.xml
 </pre>
 
 === DUAROUTER ===
 DUAROUTER is a SUMO-native tool used for defining the path from source to destination for given trips on a given network. Routing algorithms such as Dijkstra and A* can be specified to produce an offline (pre-simulation) SUMO route evaluation for vehicles. DUAROUTER produces a '''route file''', which can be used in a SUMO simulation to define the specific paths vehicles will take. =The following DUAROUTER command accepts a trips file and defines vehicles and routes for such trips on the network specified:
 
 <pre>
-duarouter --trip-files trips.trips.xml --net-file 10Nodes.net.xml  --output-file DemoRoutes.rou.xml
+duarouter --trip-files Demo.trips.xml --net-file 10Nodes.net.xml  --output-file DemoRoutes.rou.xml
 </pre>
 
 = Usage and Use-Cases =
