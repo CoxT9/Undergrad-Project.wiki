@@ -20,6 +20,12 @@ netgenerate --rand -o 10Nodes.net.xml --rand.iterations=10
 === NETCONVERT ===
 NETCONVERT is another native SUMO tool. The use case here is to convert networks from sources such as [https://www.openstreetmap.org OpenStreetMap] into SUMO-compatible networks. NETCONVERT has a wide variety of options for specifying how an incoming network ought to be converted. Here is an example network conversion, a map of the University of Manitoba Fort Garry Campus converted into a SUMO Network:
 
+The following command, using "campus.osm.xml" which was pulled from OpenStreetMap...
+<pre>
+netconvert --geometry.remove --roundabouts.guess --ramps.guess --junctions.join --tls.discard-simple --tls.join --osm-files campus.osm.xml -o campus.net.xml
+</pre>
+...will produce the following network (the command parameters were pulled from wiki recommendations).
+
 <screenshot></screenshot>
 
 == Vehicles ==
