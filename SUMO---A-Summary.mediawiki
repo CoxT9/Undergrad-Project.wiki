@@ -6,7 +6,7 @@ SUMO is a time-discrete, space-continuous traffic network simulator. Time in SUM
 
 The following graph is useful for thinking about the relationships between entities in a SUMO simulation environment:
 
-<graph></graph>
+[[images/sumo_diagram.PNG]]
 
 == Networks ==
 Networks consists of vertices (junctions) and edges (roads), which can have multiple lanes. This allows SUMO networks to be examined as graphs in the traditional sense. To avoid busywork spent building sample networks, networks can be built with different tools.
@@ -26,7 +26,7 @@ netconvert --geometry.remove --roundabouts.guess --ramps.guess --junctions.join 
 </pre>
 ...will produce the following network (the command parameters were pulled from wiki recommendations):
 
-<screenshot></screenshot>
+[[images/campus_screenshot.png]]
 
 == Vehicles ==
 Vehicles are the actors in a SUMO environment. Vehicles themselves have parameters such as emissions, size and speed. Vehicles correspond to routes (A specific path from a source to destination), which are executions of trips (A source, destination pair with no path specified). Tools exist for the generation of both routes and trips.
